@@ -123,6 +123,13 @@ the code rather than preceding it.
 [plan](codev/plans/54-multibrowser-afb-before-after-.md) ·
 [review](codev/reviews/48-multiweights-omissive-bias.md).
 
+## Machine load rule (owner ruling, 2026-12-10)
+
+Builders hold heavy work (full test runs, builds and the like) while the machine's
+load is above 30, and start it once the load is back under; light work carries on.
+Read the load with `uptime` or `afx machine` (the 1-minute figure). Every workspace
+shares this machine's cores, and Tower is the owner's only way into it.
+
 ## Git Workflow
 
 **NEVER use `git add -A` or `git add .`** - Always add files explicitly.
