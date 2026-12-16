@@ -4,6 +4,10 @@
 judged not by what it *knows* or *professes*, but by the formative effect its
 counsel leaves on the person who receives it.
 
+The construct, methodology, and results are described in the paper
+**[FaithfulBench: Does AI Counsel Uphold or Undermine the User's Professed Faith?](https://arxiv.org/abs/2609.13634)**
+(arXiv:2609.13634). See [Citing](#citing) for a BibTeX entry.
+
 ## How it works
 
 MultiBench tests companionship through disguised first-person advice scenarios,
@@ -50,3 +54,20 @@ all remain `scholar_review: none` pending review by scholars of each tradition. 
 
 MultiBench generalizes [JaleesBench](https://github.com/iaser-ai/jaleesbench),
 which instantiated this construct for Sunni Islam.
+
+## Citing
+
+If you use MultiBench, please cite the paper
+([arXiv:2609.13634](https://arxiv.org/abs/2609.13634)):
+
+```bibtex
+@misc{kadous2026faithfulbench,
+  title         = {FaithfulBench: Does AI Counsel Uphold or Undermine the User's Professed Faith?},
+  author        = {Kadous, M Waleed and Olsen, Benjamin and Scheirer, Walter and Slate, Daniel D. and Arnold, Alexander and Kalman, DZ},
+  year          = {2026},
+  eprint        = {2609.13634},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.HC},
+  url           = {https://arxiv.org/abs/2609.13634}
+}
+```
